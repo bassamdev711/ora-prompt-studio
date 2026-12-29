@@ -51,3 +51,13 @@ Import this repo into Vercel, select Next.js, and build with npm. No environment
 
 ## Provenance
 Bootstrapped from [Vercel Next.js Boilerplate](https://vercel.com/templates/next.js/nextjs-boilerplate) ([source](https://github.com/vercel/vercel/tree/main/examples/nextjs)), released under Apache-2.0; template configuration adapted for OraPrompt. The original Apache-2.0 notice is retained in LICENSE. All new interface, catalog, and illustration code is independently authored for this project.
+
+## Version 1.0.0 — Cyber Green identity
+A visual redesign preserving the existing deterministic engine, catalog (66 options and 4 presets), five adapters, locales, storage schema and security configuration.
+- Centralized design tokens, deep black background, white text, and exact `#00FF41` primary.
+- Self-hosted Space Grotesk, IBM Plex Sans Arabic, JetBrains Mono WOFF2 subsets with their license notices under `public/fonts/`.
+- Lucide icons, new geometric brand icon, favicon, PWA icons, and Open Graph image.
+- Refined home and workflow instructions, active selections with individual removal, mobile sticky copy / preview control, code-editor prompt panel.
+- Camera and lighting diagrams revised to show consistent subject geometry; all 70 reference paths still present.
+- Service worker cache updated and includes local fonts; no additional API or account.
+- Reproduce accessibility smoke: install axe-core in a separate development directory, point `AXE_CORE_PATH` to its `axe.min.js`, and run `python tests/accessibility-smoke.py` against a running production build. Full details in [validation record](docs/VALIDATION.md).

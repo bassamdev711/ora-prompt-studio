@@ -43,3 +43,6 @@ next-env.d.ts
 # Local visual smoke outputs
 ora-mobile.png
 ora-desktop.png
+ora-v1-*.png
+
+__pycache__/
