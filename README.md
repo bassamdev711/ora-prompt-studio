@@ -61,3 +61,6 @@ A visual redesign preserving the existing deterministic engine, catalog (66 opti
 - Camera and lighting diagrams revised to show consistent subject geometry; all 70 reference paths still present.
 - Service worker cache updated and includes local fonts; no additional API or account.
 - Reproduce accessibility smoke: install axe-core in a separate development directory, point `AXE_CORE_PATH` to its `axe.min.js`, and run `python tests/accessibility-smoke.py` against a running production build. Full details in [validation record](docs/VALIDATION.md).
+
+## Visual Engineering Engine — Phase 1 preview
+The separate `/engineering` workspace adds a local, serializable SceneDocument, calibrated camera math, 12 angle presets, 7 lenses, perspective/orthographic framing, WebGL viewport and a projected 2D fallback. Its camera compiler bridges into the existing five adapters. The original text studio remains available. The preview is not a full scene editor or an AI image generator. See [phase 1 validation](docs/PHASE1_VALIDATION.md) and [third-party notices](docs/THIRD_PARTY_PHASE1.md).
