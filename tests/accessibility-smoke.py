@@ -20,7 +20,14 @@ with sync_playwright() as p:
     if route=='/studio':
      print('fonts loaded',page.evaluate("Array.from(document.fonts).filter(f=>f.status==='loaded').map(f=>f.family)"),flush=True)
      assert page.evaluate("getComputedStyle(document.querySelector('#output')).fontFamily.includes('JetBrains Mono')")
-   if locale=='ar':page.goto(origin+'/studio',wait_until='networkidle');page.locator('#subject').fill('زجاجة عطر على سطح نظيف');page.locator('.option-card').filter(has_text='ثلاثة أرباع').first.click();page.locator('.option-card').filter(has_text='استوديو').first.click();page.screenshot(path=f'ora-v1-studio-ar-{w}.png')
+     page.locator('[data-testid=classic-tab-details]').click()
+     for panel in (['details','prompt'] if w==390 else ['details']):
+      if panel=='prompt':page.locator('[data-testid=classic-tab-prompt]').click()
+      r=page.evaluate("async()=>await axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}})")
+      extra=[{'id':v['id'],'nodes':[n['target'] for n in v['nodes']]} for v in r['violations']]
+      print(w,locale,route,panel,'violations',len(extra),flush=True)
+      if extra:issues.append([w,locale,route,panel,extra])
+   if locale=='ar':page.goto(origin+'/studio',wait_until='networkidle');page.locator('#subject').fill('زجاجة عطر على سطح نظيف');page.locator('[data-testid=classic-tab-details]').click();page.locator('#studio-group').select_option('angle');page.locator('.option-card').filter(has_text='ثلاثة أرباع').first.click();page.locator('#studio-group').select_option('light');page.locator('.option-card').filter(has_text='استوديو').first.click();page.screenshot(path=f'ora-v1-studio-ar-{w}.png')
    else:page.goto(origin,wait_until='networkidle');page.screenshot(path=f'ora-v1-home-en-{w}.png')
   print('console errors:',errs,flush=True);assert not errs,errs
   ctx.close()

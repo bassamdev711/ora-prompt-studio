@@ -87,7 +87,7 @@ with sync_playwright() as p:
  else: print('LIMIT WebGL loss extension unavailable',flush=True)
  # Offline preparation after initial online WebGL load.
  page.get_by_role('button',name='Prepare offline',exact=True).click();page.get_by_role('button',name='Offline ready',exact=True).wait_for(timeout=35000)
- cache_count=page.evaluate("async()=>{const c=await caches.open('oraprompt-v1.0.0-phase1-ux1');return (await c.keys()).length}")
+ cache_count=page.evaluate("async()=>{const c=await caches.open('oraprompt-v1.0.0-workbench-v1');return (await c.keys()).length}")
  ctx.set_offline(True);page.reload(wait_until='domcontentloaded');page.locator('[data-testid=camera-prompt]').wait_for(state='attached');ready(page)
  page.locator('[data-testid=focal-135]').click();check('135 mm' in prompt(page),'offline camera compiler')
  print('PASS offline engineering reload, WebGL and compile; cached entries',cache_count,flush=True)

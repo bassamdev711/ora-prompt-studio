@@ -66,3 +66,5 @@ A visual redesign preserving the existing deterministic engine, catalog (66 opti
 The separate `/engineering` workspace adds a local, serializable SceneDocument, calibrated camera math, 12 angle presets, 7 lenses, perspective/orthographic framing, WebGL viewport and a projected 2D fallback. Its camera compiler bridges into the existing five adapters. The original text studio remains available. The preview is not a full scene editor or an AI image generator. See [phase 1 validation](docs/PHASE1_VALIDATION.md) and [third-party notices](docs/THIRD_PARTY_PHASE1.md).
 
 The Phase 1 UX refinement is documented in [workbench UX notes](docs/PHASE1_UX.md). It preserves the original camera and prompt engines while keeping the live scene visible and editing panels independently scrollable.
+
+The unified workbench release extends the same responsive interaction pattern to Prompt Studio and shared navigation; see [release validation](docs/WORKBENCH_RELEASE.md).
