@@ -1,0 +1,1029 @@
+{
+  "categories": [
+    {
+      "id": "commercial",
+      "labelAr": "إعلان تجاري",
+      "labelEn": "Commercial",
+      "descAr": "صورة منتج واضحة ومقنعة",
+      "descEn": "Product photography and advertising",
+      "image": "/references/commercial.svg",
+      "kind": "product"
+    },
+    {
+      "id": "cinematic",
+      "labelAr": "سينمائي",
+      "labelEn": "Cinematic",
+      "descAr": "مشهد قصصي بإضاءة مدروسة",
+      "descEn": "Story-driven scenes and mood",
+      "image": "/references/cinematic.svg",
+      "kind": "scene"
+    },
+    {
+      "id": "character",
+      "labelAr": "شخصيات",
+      "labelEn": "Character",
+      "descAr": "شخصية أو عرض أزياء",
+      "descEn": "Characters and fashion",
+      "image": "/references/character.svg",
+      "kind": "person"
+    },
+    {
+      "id": "decor",
+      "labelAr": "ديكور",
+      "labelEn": "Interior",
+      "descAr": "تصميم داخلي ومساحات",
+      "descEn": "Rooms and interiors",
+      "image": "/references/decor.svg",
+      "kind": "room"
+    }
+  ],
+  "groups": [
+    {
+      "id": "angle",
+      "labelAr": "زاوية التصوير",
+      "labelEn": "Camera angle",
+      "type": "single",
+      "options": [
+        {
+          "id": "front",
+          "labelAr": "أمامية",
+          "labelEn": "Front",
+          "prompt": "straight-on front view",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/angle-front.svg"
+        },
+        {
+          "id": "side",
+          "labelAr": "جانبية",
+          "labelEn": "Side",
+          "prompt": "side profile view",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/angle-side.svg"
+        },
+        {
+          "id": "three-quarter",
+          "labelAr": "ثلاثة أرباع",
+          "labelEn": "Three-quarter",
+          "prompt": "three-quarter camera angle",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/angle-three-quarter.svg"
+        },
+        {
+          "id": "rear",
+          "labelAr": "خلفية",
+          "labelEn": "Rear",
+          "prompt": "rear view",
+          "categories": [
+            "commercial",
+            "character",
+            "cinematic"
+          ],
+          "image": "/references/angle-rear.svg"
+        },
+        {
+          "id": "top",
+          "labelAr": "علوية",
+          "labelEn": "Top-down",
+          "prompt": "overhead bird’s-eye view",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/angle-top.svg"
+        },
+        {
+          "id": "low",
+          "labelAr": "منخفضة",
+          "labelEn": "Low",
+          "prompt": "low-angle composition",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/angle-low.svg"
+        },
+        {
+          "id": "eye",
+          "labelAr": "مستوى العين",
+          "labelEn": "Eye-level",
+          "prompt": "eye-level camera angle",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/angle-eye.svg"
+        },
+        {
+          "id": "tilted",
+          "labelAr": "مائلة",
+          "labelEn": "Dutch angle",
+          "prompt": "slightly tilted camera angle",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/angle-tilted.svg"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "labelAr": "الإضاءة",
+      "labelEn": "Lighting",
+      "type": "single",
+      "options": [
+        {
+          "id": "soft",
+          "labelAr": "ناعمة",
+          "labelEn": "Soft",
+          "prompt": "soft diffused lighting",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/light-soft.svg"
+        },
+        {
+          "id": "natural",
+          "labelAr": "طبيعية",
+          "labelEn": "Natural",
+          "prompt": "natural daylight",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/light-natural.svg"
+        },
+        {
+          "id": "studio",
+          "labelAr": "استوديو",
+          "labelEn": "Studio",
+          "prompt": "controlled professional studio lighting",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/light-studio.svg"
+        },
+        {
+          "id": "dramatic",
+          "labelAr": "درامية",
+          "labelEn": "Dramatic",
+          "prompt": "dramatic high-contrast lighting",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/light-dramatic.svg"
+        },
+        {
+          "id": "back",
+          "labelAr": "خلفية",
+          "labelEn": "Backlit",
+          "prompt": "backlighting with rim illumination",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/light-back.svg"
+        },
+        {
+          "id": "side-light",
+          "labelAr": "جانبية",
+          "labelEn": "Side light",
+          "prompt": "directional side lighting",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/light-side-light.svg"
+        },
+        {
+          "id": "golden",
+          "labelAr": "ذهبية",
+          "labelEn": "Golden hour",
+          "prompt": "warm golden-hour lighting",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/light-golden.svg"
+        },
+        {
+          "id": "low-light",
+          "labelAr": "منخفضة",
+          "labelEn": "Low-key",
+          "prompt": "low-key light and deep shadows",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/light-low-light.svg"
+        }
+      ]
+    },
+    {
+      "id": "background",
+      "labelAr": "الخلفية",
+      "labelEn": "Background",
+      "type": "single",
+      "options": [
+        {
+          "id": "white",
+          "labelAr": "أبيض",
+          "labelEn": "White",
+          "prompt": "clean white background",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/background-white.svg"
+        },
+        {
+          "id": "black",
+          "labelAr": "أسود",
+          "labelEn": "Black",
+          "prompt": "clean black background",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/background-black.svg"
+        },
+        {
+          "id": "gray",
+          "labelAr": "رمادي",
+          "labelEn": "Gray",
+          "prompt": "neutral gray background",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/background-gray.svg"
+        },
+        {
+          "id": "beige",
+          "labelAr": "بيج",
+          "labelEn": "Beige",
+          "prompt": "soft beige background",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/background-beige.svg"
+        },
+        {
+          "id": "gradient",
+          "labelAr": "تدرج",
+          "labelEn": "Gradient",
+          "prompt": "smooth gradient background",
+          "categories": [
+            "commercial",
+            "character",
+            "cinematic"
+          ],
+          "image": "/references/background-gradient.svg"
+        },
+        {
+          "id": "studio-bg",
+          "labelAr": "استوديو",
+          "labelEn": "Studio",
+          "prompt": "minimal studio backdrop",
+          "categories": [
+            "commercial",
+            "character",
+            "cinematic"
+          ],
+          "image": "/references/background-studio-bg.svg"
+        },
+        {
+          "id": "street",
+          "labelAr": "شارع",
+          "labelEn": "Street",
+          "prompt": "realistic street setting",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/background-street.svg"
+        },
+        {
+          "id": "nature",
+          "labelAr": "طبيعة",
+          "labelEn": "Nature",
+          "prompt": "natural outdoor setting",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/background-nature.svg"
+        },
+        {
+          "id": "home",
+          "labelAr": "منزل",
+          "labelEn": "Home",
+          "prompt": "authentic interior home setting",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/background-home.svg"
+        },
+        {
+          "id": "store",
+          "labelAr": "متجر",
+          "labelEn": "Store",
+          "prompt": "well-organized retail setting",
+          "categories": [
+            "commercial",
+            "decor",
+            "cinematic"
+          ],
+          "image": "/references/background-store.svg"
+        },
+        {
+          "id": "custom",
+          "labelAr": "مخصصة",
+          "labelEn": "Custom",
+          "prompt": "",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/background-custom.svg"
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "labelAr": "الأسلوب",
+      "labelEn": "Style",
+      "type": "single",
+      "options": [
+        {
+          "id": "real",
+          "labelAr": "واقعي",
+          "labelEn": "Photoreal",
+          "prompt": "photorealistic rendering",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/style-real.svg"
+        },
+        {
+          "id": "commercial-style",
+          "labelAr": "تجاري",
+          "labelEn": "Commercial",
+          "prompt": "clean commercial photography",
+          "categories": [
+            "commercial"
+          ],
+          "image": "/references/style-commercial-style.svg"
+        },
+        {
+          "id": "film",
+          "labelAr": "سينمائي",
+          "labelEn": "Cinematic",
+          "prompt": "cinematic composition and color grading",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/style-film.svg"
+        },
+        {
+          "id": "luxury",
+          "labelAr": "فاخر",
+          "labelEn": "Luxury",
+          "prompt": "refined luxury aesthetic",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/style-luxury.svg"
+        },
+        {
+          "id": "minimal",
+          "labelAr": "بسيط",
+          "labelEn": "Minimal",
+          "prompt": "minimalist composition",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/style-minimal.svg"
+        },
+        {
+          "id": "classic",
+          "labelAr": "كلاسيكي",
+          "labelEn": "Classic",
+          "prompt": "classic timeless visual style",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/style-classic.svg"
+        },
+        {
+          "id": "modern",
+          "labelAr": "عصري",
+          "labelEn": "Modern",
+          "prompt": "modern visual design",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/style-modern.svg"
+        },
+        {
+          "id": "documentary",
+          "labelAr": "وثائقي",
+          "labelEn": "Documentary",
+          "prompt": "authentic documentary photography",
+          "categories": [
+            "cinematic",
+            "character"
+          ],
+          "image": "/references/style-documentary.svg"
+        },
+        {
+          "id": "3d",
+          "labelAr": "ثلاثي الأبعاد",
+          "labelEn": "3D",
+          "prompt": "polished three-dimensional rendering",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/style-3d.svg"
+        },
+        {
+          "id": "editorial",
+          "labelAr": "تحريري",
+          "labelEn": "Editorial",
+          "prompt": "editorial photography aesthetic",
+          "categories": [
+            "commercial",
+            "character",
+            "cinematic"
+          ],
+          "image": "/references/style-editorial.svg"
+        }
+      ]
+    },
+    {
+      "id": "pose",
+      "labelAr": "الوضعية",
+      "labelEn": "Pose",
+      "type": "single",
+      "options": [
+        {
+          "id": "standing",
+          "labelAr": "وقوف",
+          "labelEn": "Standing",
+          "prompt": "natural standing pose",
+          "categories": [
+            "character",
+            "commercial"
+          ],
+          "image": "/references/pose-standing.svg"
+        },
+        {
+          "id": "sitting",
+          "labelAr": "جلوس",
+          "labelEn": "Sitting",
+          "prompt": "comfortable seated pose",
+          "categories": [
+            "character",
+            "commercial"
+          ],
+          "image": "/references/pose-sitting.svg"
+        },
+        {
+          "id": "walking",
+          "labelAr": "مشي",
+          "labelEn": "Walking",
+          "prompt": "walking naturally",
+          "categories": [
+            "character",
+            "commercial"
+          ],
+          "image": "/references/pose-walking.svg"
+        },
+        {
+          "id": "turn",
+          "labelAr": "التفات",
+          "labelEn": "Turning",
+          "prompt": "turning slightly toward camera",
+          "categories": [
+            "character",
+            "commercial"
+          ],
+          "image": "/references/pose-turn.svg"
+        },
+        {
+          "id": "front-pose",
+          "labelAr": "أمامية",
+          "labelEn": "Facing front",
+          "prompt": "facing forward",
+          "categories": [
+            "character",
+            "commercial"
+          ],
+          "image": "/references/pose-front-pose.svg"
+        },
+        {
+          "id": "side-pose",
+          "labelAr": "جانبية",
+          "labelEn": "Side pose",
+          "prompt": "body turned to the side",
+          "categories": [
+            "character",
+            "commercial"
+          ],
+          "image": "/references/pose-side-pose.svg"
+        },
+        {
+          "id": "motion",
+          "labelAr": "حركة",
+          "labelEn": "Motion",
+          "prompt": "dynamic motion with clear silhouette",
+          "categories": [
+            "character",
+            "commercial"
+          ],
+          "image": "/references/pose-motion.svg"
+        },
+        {
+          "id": "relaxed",
+          "labelAr": "طبيعية",
+          "labelEn": "Relaxed",
+          "prompt": "relaxed natural posture",
+          "categories": [
+            "character",
+            "commercial"
+          ],
+          "image": "/references/pose-relaxed.svg"
+        }
+      ]
+    },
+    {
+      "id": "ratio",
+      "labelAr": "الأبعاد",
+      "labelEn": "Aspect ratio",
+      "type": "single",
+      "options": [
+        {
+          "id": "1:1",
+          "labelAr": "1:1",
+          "labelEn": "1:1",
+          "prompt": "1:1",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/ratio-1x1.svg"
+        },
+        {
+          "id": "4:5",
+          "labelAr": "4:5",
+          "labelEn": "4:5",
+          "prompt": "4:5",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/ratio-4x5.svg"
+        },
+        {
+          "id": "9:16",
+          "labelAr": "9:16",
+          "labelEn": "9:16",
+          "prompt": "9:16",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/ratio-9x16.svg"
+        },
+        {
+          "id": "16:9",
+          "labelAr": "16:9",
+          "labelEn": "16:9",
+          "prompt": "16:9",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/ratio-16x9.svg"
+        },
+        {
+          "id": "3:4",
+          "labelAr": "3:4",
+          "labelEn": "3:4",
+          "prompt": "3:4",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/ratio-3x4.svg"
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "labelAr": "الجودة",
+      "labelEn": "Detail",
+      "type": "single",
+      "options": [
+        {
+          "id": "standard",
+          "labelAr": "عادية",
+          "labelEn": "Standard",
+          "prompt": "clear coherent image",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/quality-standard.svg"
+        },
+        {
+          "id": "high",
+          "labelAr": "عالية",
+          "labelEn": "High",
+          "prompt": "high visual quality",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/quality-high.svg"
+        },
+        {
+          "id": "detail",
+          "labelAr": "تفاصيل دقيقة",
+          "labelEn": "Fine detail",
+          "prompt": "fine detail and sharp subject focus",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/quality-detail.svg"
+        },
+        {
+          "id": "professional",
+          "labelAr": "تصوير احترافي",
+          "labelEn": "Professional",
+          "prompt": "professional photography finish",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/quality-professional.svg"
+        }
+      ]
+    },
+    {
+      "id": "mood",
+      "labelAr": "الأجواء",
+      "labelEn": "Mood",
+      "type": "single",
+      "options": [
+        {
+          "id": "warm",
+          "labelAr": "دافئة",
+          "labelEn": "Warm",
+          "prompt": "warm atmosphere",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/mood-warm.svg"
+        },
+        {
+          "id": "cool",
+          "labelAr": "باردة",
+          "labelEn": "Cool",
+          "prompt": "cool atmosphere",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/mood-cool.svg"
+        },
+        {
+          "id": "neutral",
+          "labelAr": "محايدة",
+          "labelEn": "Neutral",
+          "prompt": "neutral color palette",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/mood-neutral.svg"
+        },
+        {
+          "id": "gentle",
+          "labelAr": "ناعمة",
+          "labelEn": "Gentle",
+          "prompt": "gentle atmosphere",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/mood-gentle.svg"
+        },
+        {
+          "id": "dark",
+          "labelAr": "داكنة",
+          "labelEn": "Dark",
+          "prompt": "dark atmospheric mood",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/mood-dark.svg"
+        },
+        {
+          "id": "bright",
+          "labelAr": "مشرقة",
+          "labelEn": "Bright",
+          "prompt": "bright airy atmosphere",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/mood-bright.svg"
+        },
+        {
+          "id": "lux",
+          "labelAr": "فاخرة",
+          "labelEn": "Luxury",
+          "prompt": "luxurious atmosphere",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/mood-lux.svg"
+        },
+        {
+          "id": "nature-mood",
+          "labelAr": "طبيعية",
+          "labelEn": "Natural",
+          "prompt": "organic natural atmosphere",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/mood-nature-mood.svg"
+        }
+      ]
+    },
+    {
+      "id": "constraints",
+      "labelAr": "القيود",
+      "labelEn": "Constraints",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "colors",
+          "labelAr": "حفظ الألوان",
+          "labelEn": "Preserve colors",
+          "prompt": "Preserve the exact product or reference colors.",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/constraints-colors.svg"
+        },
+        {
+          "id": "shape",
+          "labelAr": "حفظ الشكل",
+          "labelEn": "Preserve shape",
+          "prompt": "Preserve the original shape, proportions, and details.",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/constraints-shape.svg"
+        },
+        {
+          "id": "elements",
+          "labelAr": "عدم إضافة عناصر",
+          "labelEn": "Keep elements",
+          "prompt": "Include only the specified elements.",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/constraints-elements.svg"
+        },
+        {
+          "id": "identity",
+          "labelAr": "حفظ الهوية",
+          "labelEn": "Preserve identity",
+          "prompt": "Preserve the original identity, logo, and key visual details.",
+          "categories": [
+            "commercial",
+            "cinematic",
+            "character",
+            "decor"
+          ],
+          "image": "/references/constraints-identity.svg"
+        }
+      ]
+    }
+  ],
+  "engines": [
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini"
+    },
+    {
+      "id": "grok",
+      "name": "Grok"
+    },
+    {
+      "id": "midjourney",
+      "name": "Midjourney"
+    },
+    {
+      "id": "flux",
+      "name": "FLUX"
+    }
+  ],
+  "presets": [
+    {
+      "id": "product-clean",
+      "category": "commercial",
+      "labelAr": "منتج بخلفية بيضاء",
+      "labelEn": "Clean product",
+      "selections": {
+        "angle": "three-quarter",
+        "light": "studio",
+        "background": "white",
+        "style": "commercial-style",
+        "ratio": "4:5",
+        "quality": "professional",
+        "constraints": [
+          "colors",
+          "shape",
+          "elements"
+        ]
+      }
+    },
+    {
+      "id": "film-still",
+      "category": "cinematic",
+      "labelAr": "لقطة فيلم",
+      "labelEn": "Film still",
+      "selections": {
+        "angle": "low",
+        "light": "dramatic",
+        "style": "film",
+        "ratio": "16:9",
+        "mood": "dark"
+      }
+    },
+    {
+      "id": "fashion",
+      "category": "character",
+      "labelAr": "عرض أزياء",
+      "labelEn": "Fashion portrait",
+      "selections": {
+        "angle": "eye",
+        "pose": "standing",
+        "light": "soft",
+        "style": "editorial",
+        "ratio": "3:4",
+        "quality": "detail"
+      }
+    },
+    {
+      "id": "interior",
+      "category": "decor",
+      "labelAr": "غرفة عصرية",
+      "labelEn": "Modern interior",
+      "selections": {
+        "angle": "three-quarter",
+        "light": "natural",
+        "style": "modern",
+        "ratio": "16:9",
+        "mood": "warm"
+      }
+    }
+  ]
+}
