@@ -32,7 +32,7 @@ with sync_playwright() as p:
  page.locator('nav a[href="/about"]').click();page.locator('.about-grid').wait_for()
  page.locator('nav a[href="/"]').click();page.locator('.cat-card').first.wait_for()
  page.evaluate('navigator.serviceWorker.ready');page.wait_for_function('navigator.serviceWorker.controller !== null')
- assert page.evaluate("(async()=>{const c=await caches.open('oraprompt-v1.0.0-phase1');return (await c.keys()).filter(r=>r.url.includes('/fonts/')&&r.url.endsWith('.woff2')).length===10})()")
+ assert page.evaluate("(async()=>{const c=await caches.open('oraprompt-v1.0.0-phase1-ux1');return (await c.keys()).filter(r=>r.url.includes('/fonts/')&&r.url.endsWith('.woff2')).length===10})()")
  page.locator('nav a[href="/studio"]').click();page.locator('#subject').wait_for()
  page.wait_for_timeout(500)
  offline[0]=True;c.set_offline(True);page.reload(wait_until='domcontentloaded');page.locator('#subject').fill('Offline prompt');assert 'Offline prompt' in page.locator('#output').input_value()

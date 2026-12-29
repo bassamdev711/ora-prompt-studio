@@ -1,6 +1,6 @@
 'use client';
 
-import { Component, type ReactNode, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { Component, type CSSProperties, type ReactNode, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useThree } from '@react-three/fiber';
 import { Matrix4, OrthographicCamera, PerspectiveCamera, Vector3, MathUtils } from 'three';
 import type { SceneDocument, CameraDefinition, Vec3 } from '@/engine/scene/model';
@@ -293,7 +293,7 @@ export default function Viewport({ document, locale, onCameraChange, quality, fo
       <span><i className={mode === 'webgl' ? styles.live : styles.idle} />{status === 'checking' && !force2D ? copy.checking : mode === 'webgl' ? copy.webgl : copy.fallback}</span>
       <span>{copy.reference}</span>
     </div>
-    <div ref={frame} tabIndex={0} role='group' aria-label={copy.canvas} className={styles.frame} dir='ltr' style={{ aspectRatio: d.aspect, maxWidth: `${d.aspect * 65}vh` }}
+    <div className={styles.stage}><div ref={frame} tabIndex={0} role='group' aria-label={copy.canvas} className={styles.frame} dir='ltr' style={{ aspectRatio: d.aspect, "--frame-aspect": d.aspect } as CSSProperties}
       onPointerDown={event => {
         if (event.pointerType === 'mouse' && event.button !== 0) return;
         frame.current?.focus({ preventScroll: true });
@@ -335,7 +335,7 @@ export default function Viewport({ document, locale, onCameraChange, quality, fo
         <path d='M143 150H157 M150 143V157' fill='none' stroke='#00FF41' vectorEffect='non-scaling-stroke' />
       </svg>}
       <span className={styles.hud}>{document.camera.projection === 'perspective' ? `${document.camera.focalLengthMm}mm · ${(d.verticalFovDeg ?? 0).toFixed(1)}° V` : `ORTHO · ${document.camera.orthoHeightM}m`} <br />{d.distanceM.toFixed(2)}m · AZ {d.azimuthDeg.toFixed(0)}° · EL {d.elevationDeg.toFixed(0)}°</span>
-    </div>
+    </div></div>
     <div className={styles.footer}><p>{copy.help}</p>{mode === '2d' && <p>{copy.explanation}</p>}
       {!force2D && status === '2d' && <p role='status'>{copy.unavailable} <button type='button' onClick={() => { setStatus('checking'); setRevision(value => value+1); }}>{copy.retry}</button></p>}
     </div>
